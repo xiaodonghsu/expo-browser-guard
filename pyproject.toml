@@ -1,0 +1,15 @@
+[project]
+name = "expo-chrome-guard"
+version = "0.1.0"
+description = "Chrome guard overlay for Expo web programs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.7.0",
+    "pyinstaller>=6.14.0",
+    "requests>=2.31.0",
+    "websocket-client>=1.8.0",
+]
+
+[tool.uv]
+package = false
